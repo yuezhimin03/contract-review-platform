@@ -1,0 +1,77 @@
+{
+  "note": "小样本评测（2 份虚构埋点合同 + 1 份干净对照），仅作回归检查，不代表真实表现",
+  "cases": {
+    "sample_1_v1": {
+      "expected_categories": [
+        "auto_renewal",
+        "excessive_penalty",
+        "ip_transfer",
+        "liability_imbalance",
+        "missing_clause",
+        "payment_risk",
+        "term_anomaly",
+        "uncapped_liability",
+        "unilateral_right",
+        "vague_language"
+      ],
+      "detected_categories": [
+        "auto_renewal",
+        "excessive_penalty",
+        "ip_transfer",
+        "liability_imbalance",
+        "missing_clause",
+        "payment_risk",
+        "term_anomaly",
+        "uncapped_liability",
+        "unilateral_right",
+        "vague_language"
+      ],
+      "missed_categories": [],
+      "extra_categories": [],
+      "findings_total": 14,
+      "high_or_critical": 7,
+      "health_score": 40
+    },
+    "sample_2": {
+      "expected_categories": [
+        "excessive_penalty",
+        "missing_clause",
+        "payment_risk",
+        "term_anomaly",
+        "uncapped_liability",
+        "unilateral_right",
+        "vague_language"
+      ],
+      "detected_categories": [
+        "excessive_penalty",
+        "missing_clause",
+        "payment_risk",
+        "term_anomaly",
+        "uncapped_liability",
+        "unilateral_right",
+        "vague_language"
+      ],
+      "missed_categories": [],
+      "extra_categories": [],
+      "findings_total": 13,
+      "high_or_critical": 6,
+      "health_score": 48
+    },
+    "clean": {
+      "expected_categories": [],
+      "detected_categories": [],
+      "missed_categories": [],
+      "extra_categories": [],
+      "findings_total": 0,
+      "high_or_critical": 0,
+      "health_score": 100
+    }
+  },
+  "revision_improvement": {
+    "v1_findings": 14,
+    "v2_findings": 0,
+    "v1_health": 40,
+    "v2_health": 100
+  },
+  "planted_category_recall": 1.0
+}

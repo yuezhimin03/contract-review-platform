@@ -1,0 +1,47 @@
+:root{--bg:#f4f6f9;--card:#fff;--text:#1c2430;--muted:#667085;--border:#dde3ea;--accent:#2563eb;
+--critical:#b42318;--high:#dc6803;--medium:#b54708;--low:#027a48}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.5rem;background:var(--card);border-bottom:1px solid var(--border);flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}.sub{color:var(--muted);margin:.3rem 0 0;font-size:.85rem}
+.role-box{display:flex;gap:.5rem;align-items:center;font-size:.9rem}
+main{display:grid;grid-template-columns:340px 1fr;gap:1rem;padding:1rem 1.5rem;align-items:start}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.panel,.detail{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1rem;margin-bottom:1rem}
+h2{font-size:1rem;margin:.2rem 0 .8rem}h3{font-size:.95rem;margin:1.2rem 0 .5rem}
+input,textarea,select{width:100%;padding:.5rem;border:1px solid var(--border);border-radius:6px;margin-bottom:.5rem;font:inherit}
+.role-box input,.role-box select{width:auto;margin:0}
+button{padding:.45rem .9rem;border:1px solid var(--border);background:var(--card);border-radius:6px;cursor:pointer;font:inherit}
+button:hover{border-color:var(--accent)}button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button.small{padding:.2rem .6rem;font-size:.82rem}
+.contract-list{list-style:none;margin:0;padding:0}
+.contract-list li{padding:.65rem;border:1px solid var(--border);border-radius:8px;margin-bottom:.5rem;cursor:pointer}
+.contract-list li.active{border-color:var(--accent);background:#eff4ff}
+.contract-list .meta{color:var(--muted);font-size:.8rem;margin-top:.25rem}
+.badge{display:inline-block;padding:.05rem .5rem;border-radius:999px;font-size:.75rem;color:#fff;vertical-align:middle}
+.badge.critical{background:var(--critical)}.badge.high{background:var(--high)}
+.badge.medium{background:var(--medium)}.badge.low{background:var(--low)}
+.badge.gray{background:#98a2b3}.badge.open{background:var(--accent)}
+.stats{display:flex;gap:.7rem;flex-wrap:wrap;margin:.8rem 0}
+.stat{border:1px solid var(--border);border-radius:8px;padding:.6rem .9rem;min-width:96px}
+.stat b{font-size:1.3rem;display:block}.stat span{color:var(--muted);font-size:.8rem}
+.toolbar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.6rem 0}
+.toolbar select{width:auto;margin:0}
+.clause{border:1px solid var(--border);border-radius:8px;padding:.8rem;margin-bottom:.7rem}
+.clause h4{margin:0 0 .4rem;font-size:.95rem}
+.clause p{white-space:pre-wrap;line-height:1.7;margin:.3rem 0}
+mark{background:#fde68a;padding:0 .1rem;border-radius:2px}
+.risk{border-left:4px solid var(--medium);background:#fffaf0;padding:.55rem .8rem;margin:.5rem 0;border-radius:0 6px 6px 0;font-size:.9rem}
+.risk.critical{border-color:var(--critical);background:#fef3f2}.risk.high{border-color:var(--high)}
+.risk.low{border-color:var(--low);background:#ecfdf3}
+.risk.dismissed{opacity:.55}.risk .basis{color:var(--muted)}
+.annotation{background:#f8fafc;border:1px solid var(--border);border-radius:6px;padding:.5rem .8rem;margin:.4rem 0;font-size:.9rem}
+.annotation.reply{margin-left:1.6rem}.annotation.resolved{opacity:.6}
+.annotation .meta{color:var(--muted);font-size:.78rem}
+.diff-add{background:#dcfae6}.diff-del{background:#fee4e2;text-decoration:line-through}
+.diff-entry{border:1px solid var(--border);border-radius:8px;padding:.7rem;margin-bottom:.6rem;white-space:pre-wrap;line-height:1.7}
+.audit{font-size:.82rem;color:var(--muted);max-height:180px;overflow:auto}
+.hint,.empty{color:var(--muted);font-size:.85rem}
+#toast{position:fixed;bottom:1.2rem;left:50%;transform:translateX(-50%);background:#1c2430;color:#fff;
+padding:.6rem 1.1rem;border-radius:8px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw}
+#toast.show{opacity:1}
+.filters{display:flex;gap:.4rem;flex-wrap:wrap}.filters button.active{background:var(--accent);color:#fff}

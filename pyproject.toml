@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-review-platform"
+version = "0.1.0"
+description = "AI 合同审查协作平台（个人项目）：规则引擎 + DeepSeek/mock LLM + 条款级 diff + 批注协作，零依赖可运行"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = ["fastapi", "uvicorn"]
+
+[tool.setuptools]
+packages = ["contract_review"]

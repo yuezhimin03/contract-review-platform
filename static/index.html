@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 合同审查协作平台（个人项目）</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>AI 合同审查协作平台</h1>
+    <p class="sub">个人项目 · 示例合同为虚构内容 · 辅助审查，不构成法律意见 · <span id="llmMode">LLM 模式检测中…</span></p>
+  </div>
+  <label class="role-box">演示角色
+    <select id="roleSelect">
+      <option value="owner">owner（所有者）</option>
+      <option value="reviewer">reviewer（审查人）</option>
+      <option value="viewer">viewer（只读）</option>
+    </select>
+    <input id="userInput" value="demo-owner" aria-label="用户名">
+  </label>
+</header>
+
+<main>
+  <aside>
+    <div class="panel">
+      <h2>合同列表</h2>
+      <input id="searchInput" placeholder="搜索标题…" aria-label="搜索合同">
+      <ul id="contractList" class="contract-list"></ul>
+    </div>
+    <div class="panel">
+      <h2>新建合同</h2>
+      <input id="newTitle" placeholder="合同标题">
+      <textarea id="newText" rows="7" placeholder="粘贴合同文本（按 第一条 / 一、 / 1. 切分条款）…"></textarea>
+      <input type="file" id="fileInput" accept=".txt,.md,.docx">
+      <button id="createBtn" class="primary">创建并审查</button>
+      <p class="hint">支持 txt / md / docx 上传；viewer 角色无创建权限（可切换角色演示权限拦截）。</p>
+    </div>
+  </aside>
+
+  <section id="detail" class="detail">
+    <p class="empty">从左侧选择一份合同查看审查详情。</p>
+  </section>
+</main>
+
+<div id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>

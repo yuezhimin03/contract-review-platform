@@ -1,0 +1,3 @@
+# 可选：仅 FastAPI 入口需要；默认零依赖路径无需安装任何包
+fastapi
+uvicorn
